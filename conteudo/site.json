@@ -1,0 +1,797 @@
+{
+ "slug": "tamarin-cs",
+ "nome": "Tamarin.cs",
+ "base": "Tamarin",
+ "sufixo": ".cs",
+ "slogan": "Cast it. Move it. Play it.",
+ "slogan_par": {
+  "pt": "Recorte. Mova. Apresente.",
+  "en": "Cast it. Move it. Play it."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f6e6c4"
+ },
+ "nivel": "Iniciante",
+ "fontes": {
+  "google": "family=Almendra:wght@700&family=Alegreya+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender C# criando jogos: classes, LINQ, eventos e async/await.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de C# grátis em jogo: classes, LINQ, async/await e .NET · Tamarin.cs",
+   "en": "Free C# course as a game: classes, LINQ, async/await and .NET · Tamarin.cs"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender C# do zero criando jogos 2D: variáveis, classes, structs, interfaces, LINQ, eventos, async/await e testes no .NET. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn C# from scratch by making 2D games: variables, classes, structs, interfaces, LINQ, events, async/await and tests on .NET. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "C#",
+   "CSharp",
+   ".NET",
+   "programação orientada a objetos",
+   "classes e structs",
+   "records",
+   "interfaces",
+   "polimorfismo",
+   "LINQ",
+   "delegates e eventos",
+   "expressões lambda",
+   "async e await",
+   "tratamento de exceções",
+   "máquina de estados",
+   "detecção de colisão",
+   "game loop",
+   "delta time",
+   "desenvolvimento de jogos 2D",
+   "testes automatizados"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "C# e criação de jogos",
+   "en": "C# and game making"
+  },
+  "lead": {
+   "pt": "Uma trupe de teatro de sombras viaja pela Mata Atlântica, e as figuras só se mexem quando alguém escreve o que elas fazem. Com o mico Tamarin, você aprende C# do zero: classes, LINQ, eventos e async/await.",
+   "en": "A shadow theater troupe travels through the Atlantic Forest, and its puppets only move when someone writes what they do. With Tamarin, you learn C# from scratch: classes, LINQ, events and async/await."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Tamarin.cs é um jogo para aprender C# e .NET criando pequenos jogos 2D. Você escreve classes, structs, interfaces, LINQ, eventos e async/await, e vê cada linha mover uma figura no palco. O jogo é o meio; a linguagem é o que se aprende.",
+   "en": "Tamarin.cs is a game to learn C# and .NET by making small 2D games. You write classes, structs, interfaces, LINQ, events and async/await, and watch each line move a puppet on stage. The game is the means; the language is what you learn."
+  },
+  "publico": {
+   "pt": "Iniciantes que querem criar jogos, estudantes, quem já programa em Python ou JavaScript e quem vai usar C# em outras áreas. Não pede nenhum conhecimento anterior.",
+   "en": "Beginners who want to make games, students, people who already code in Python or JavaScript, and anyone who will use C# in other fields. No previous knowledge needed."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Programação. Combina com Coral.py, outra porta de entrada para programar, e com Gecko.test, que se aprofunda em testes.",
+   "en": "Suggested track: Programming. It pairs with Coral.py, another way into programming, and with Gecko.test, which goes deeper into testing."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "A turnê, em doze vilas",
+   "en": "The tour, in twelve villages"
+  },
+  "texto": {
+   "pt": "Cada vila pede um espetáculo diferente. O que você cria em uma apresentação vai para o baú e reaparece na próxima, até a estreia do seu próprio jogo.",
+   "en": "Each village asks for a different show. What you create for one performance goes into the trunk and comes back in the next, until your own game premieres."
+  },
+  "toque": {
+   "pt": "Toque numa vila",
+   "en": "Tap a village"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Ver",
+    "en": "Watch"
+   },
+   "desc": {
+    "pt": "O pedido da vila e a cena que não funciona.",
+    "en": "The village’s request and the scene that doesn’t work."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "O que o código fará no próximo quadro.",
+    "en": "What the code will do on the next frame."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Mudar",
+    "en": "Change"
+   },
+   "desc": {
+    "pt": "Uma parte pequena por vez.",
+    "en": "One small part at a time."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Espiar",
+    "en": "Peek"
+   },
+   "desc": {
+    "pt": "O bastidor, com posição, velocidade e estado.",
+    "en": "Backstage, with position, speed and state."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Apresentar",
+    "en": "Perform"
+   },
+   "desc": {
+    "pt": "Depois de passar nos testes, em computador rápido e lento.",
+    "en": "After passing the tests, on fast and slow computers."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "O mico que corria mais no computador novo",
+   "en": "The tamarin that ran faster on the new computer"
+  },
+  "cena": {
+   "pt": "O palco tem 600 pontos de largura. Na vila de cima, com um computador novo, o mico atravessa em 2 segundos. Na vila de baixo, com um antigo, leva 4. O código é o mesmo.",
+   "en": "The stage is 600 points wide. In the upper village, with a new computer, the tamarin crosses it in 2 seconds. In the lower village, with an old one, it takes 4. The code is the same."
+  },
+  "acao": {
+   "pt": "Você prevê quanto ele anda em um segundo, mede no bastidor, descarta a explicação fácil e troca passo por quadro por velocidade por segundo.",
+   "en": "You predict how far he goes in one second, measure it backstage, rule out the easy explanation and swap steps per frame for speed per second."
+  },
+  "criterio": {
+   "pt": "A distância em um segundo é a mesma a 60, a 30 e numa taxa irregular de quadros, e você explica a diferença entre quadro e segundo.",
+   "en": "The distance in one second is the same at 60, at 30 and at an irregular frame rate, and you explain the difference between a frame and a second."
+  },
+  "transferencia": {
+   "pt": "E se, no computador lento, o mico agora andar tanto em um quadro que passe pela parede sem tocá-la? Multiplicar pelo tempo não resolve: é preciso dividir o movimento em passos menores ou conferir o caminho inteiro.",
+   "en": "What if, on the slow computer, the tamarin now moves so far in one frame that he goes through the wall without touching it? Multiplying by time won’t help: you need to split the movement into smaller steps or check the whole path."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem viaja com a trupe",
+  "en": "Who travels with the troupe"
+ },
+ "personagens": [
+  {
+   "nome": "Tamarin",
+   "arte": "p-tamarin",
+   "cor": "#a83a12",
+   "papel": {
+    "pt": "Guia · mico-leão-dourado",
+    "en": "Guide · golden lion tamarin"
+   },
+   "desc": {
+    "pt": "Move as figuras e ensaia quantas vezes precisar. É curioso e quer saber o que acontece se mudar só um número.",
+    "en": "He moves the puppets and rehearses as many times as it takes. He is curious and wants to know what happens if you change just one number."
+   }
+  },
+  {
+   "nome": "Dona Preguiça",
+   "arte": "p-preguica",
+   "cor": "#a83a12",
+   "papel": {
+    "pt": "Diretora · preguiça-de-coleira",
+    "en": "Director · maned sloth"
+   },
+   "desc": {
+    "pt": "Lê o texto inteiro antes de deixar alguém entrar em cena. Como o compilador, ela aponta a linha e a regra.",
+    "en": "She reads the whole script before letting anyone on stage. Like the compiler, she points to the line and the rule."
+   }
+  },
+  {
+   "nome": "Beto",
+   "arte": "p-beto",
+   "cor": "#a83a12",
+   "papel": {
+    "pt": "Efeitos · quati",
+    "en": "Effects · coati"
+   },
+   "desc": {
+    "pt": "Inventa brilho, trovão e chuva de estrelas, e esquece a regra do jogo. Ajuda a ver o que é enfeite e o que faz falta.",
+    "en": "He invents sparkles, thunder and showers of stars, and forgets the rule of the game. He helps you tell decoration from what is really needed."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "A estreia",
+   "en": "The premiere"
+  },
+  "texto": {
+   "pt": "Você cria um jogo 2D pequeno, de tema livre, com uma regra clara, começo, fim e recomeço. Ele tem classes com papéis distintos, máquina de estados, movimento igual em qualquer computador, pelo menos seis testes e uma opção de acessibilidade. Depois você observa alguém jogando, muda algo e registra o motivo. O código sai como um projeto C# comum.",
+   "en": "You create a small 2D game on any theme, with a clear rule, a beginning, an end and a restart. It has classes with distinct roles, a state machine, movement that is the same on any computer, at least six tests and one accessibility option. Then you watch someone play, change something and write down why. The code is exported as a regular C# project."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Código",
+    "en": "Code"
+   },
+   "ev": {
+    "pt": "Tipos, classes e organização em C#.",
+    "en": "Types, classes and organization in C#."
+   },
+   "peso": 35
+  },
+  {
+   "nome": {
+    "pt": "Jogo",
+    "en": "Game"
+   },
+   "ev": {
+    "pt": "Regra clara, em qualquer velocidade de quadros.",
+    "en": "A clear rule, at any frame rate."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Testes",
+    "en": "Tests"
+   },
+   "ev": {
+    "pt": "Da regra, com falhas tratadas.",
+    "en": "Of the rule, with failures handled."
+   },
+   "peso": 20
+  },
+  {
+   "nome": {
+    "pt": "Melhoria",
+    "en": "Improvement"
+   },
+   "ev": {
+    "pt": "Feita a partir do que você observou.",
+    "en": "Made from what you observed."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "O palco mostra, o bastidor explica",
+  "en": "The stage shows, backstage explains"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "Dois lados da cena",
+    "en": "Two sides of the scene"
+   },
+   "d": {
+    "pt": "No palco, só o que a plateia vê. No bastidor, o nome, a posição e o estado de cada objeto.",
+    "en": "On stage, only what the audience sees. Backstage, the name, position and state of every object."
+   }
+  },
+  {
+   "t": {
+    "pt": "Ninguém precisa de reflexo rápido",
+    "en": "No quick reflexes needed"
+   },
+   "d": {
+    "pt": "Todo espetáculo roda em câmera lenta ou quadro a quadro. Quem confere é o programa.",
+    "en": "Every show can run in slow motion or frame by frame. The program does the checking."
+   }
+  },
+  {
+   "t": {
+    "pt": "Erro com tradução",
+    "en": "Errors, explained"
+   },
+   "d": {
+    "pt": "A mensagem original do compilador aparece com a explicação ao lado.",
+    "en": "The compiler’s original message appears with the explanation beside it."
+   }
+  },
+  {
+   "t": {
+    "pt": "Figuras próprias",
+    "en": "Our own puppets"
+   },
+   "d": {
+    "pt": "O teatro de sombras tem tradições em vários países. O jogo as credita e cria figuras da fauna brasileira, sem copiar personagens.",
+    "en": "Shadow theater has traditions in many countries. The game credits them and creates puppets of Brazilian animals, without copying characters."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "coral-py",
+  "nome": "Coral.py",
+  "texto": {
+   "pt": "O Coral.py já está no ar e é gratuito: aprenda a programar do zero, em Python. A lógica que você aprender lá serve aqui.",
+   "en": "Coral.py is already live and free: learn to code from scratch, in Python. The logic you learn there works here too."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "C# e .NET são da Microsoft; este é um projeto independente. O mico-leão-dourado só existe na Mata Atlântica do Rio de Janeiro e continua ameaçado.",
+  "en": "C# and .NET belong to Microsoft; this is an independent project. The golden lion tamarin lives only in the Atlantic Forest of Rio de Janeiro and is still endangered."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Recorte",
+    "en": "Cutout"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Elenco",
+    "en": "Cast"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Cena",
+    "en": "Scene"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Estreia",
+    "en": "Premiere"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Lantern",
+   "nome_pt": "Lanterna",
+   "ato": 1,
+   "comp": {
+    "pt": "Primeiro programa, variáveis, tipos, texto, chamada de método, compilar e executar",
+    "en": "First program, variables, types, text, method calls, compiling and running"
+   },
+   "missao": {
+    "pt": "Fazer Tamarin entrar em cena e dizer seu nome.",
+    "en": "Get Tamarin on stage to say his name."
+   },
+   "sabe": {
+    "pt": "Separar erro de compilação de erro em execução.",
+    "en": "Tell a compile error from a runtime error."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Script",
+   "nome_pt": "Roteiro",
+   "ato": 1,
+   "comp": {
+    "pt": "Operadores, condições, switch, divisão inteira, conversões e comparação",
+    "en": "Operators, conditions, switch, integer division, conversions and comparison"
+   },
+   "missao": {
+    "pt": "Decidir como a figura reage a cada tecla.",
+    "en": "Decide how the puppet reacts to each key."
+   },
+   "sabe": {
+    "pt": "Cobrir todos os casos, até o de nenhuma tecla.",
+    "en": "Cover every case, even when no key is pressed."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Rehearsal",
+   "nome_pt": "Ensaio",
+   "ato": 1,
+   "comp": {
+    "pt": "Laços, listas, vetores, métodos, parâmetros, retorno e escopo",
+    "en": "Loops, lists, arrays, methods, parameters, return values and scope"
+   },
+   "missao": {
+    "pt": "Pôr uma fileira de vaga-lumes no palco sem repetir código.",
+    "en": "Put a row of fireflies on stage without repeating code."
+   },
+   "sabe": {
+    "pt": "Reusar o mesmo método com qualquer quantidade, inclusive zero.",
+    "en": "Reuse the same method with any amount, zero included."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Cast",
+   "nome_pt": "Elenco",
+   "ato": 2,
+   "comp": {
+    "pt": "Classes, objetos, construtores, propriedades, referências e tipos anuláveis",
+    "en": "Classes, objects, constructors, properties, references and nullable types"
+   },
+   "missao": {
+    "pt": "Criar um elenco em que cada figura tem estado próprio.",
+    "en": "Create a cast where each puppet has its own state."
+   },
+   "sabe": {
+    "pt": "Distinguir classe, objeto e referência, e tratar o null.",
+    "en": "Tell class, object and reference apart, and handle null."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Paper",
+   "nome_pt": "Papel",
+   "ato": 2,
+   "comp": {
+    "pt": "Struct e classe, records, enum, igualdade e cópia",
+    "en": "Struct and class, records, enum, equality and copying"
+   },
+   "missao": {
+    "pt": "Descobrir por que mover uma posição copiada não move a figura.",
+    "en": "Find out why moving a copied position doesn’t move the puppet."
+   },
+   "sabe": {
+    "pt": "Escolher entre valor e referência, e dizer por quê.",
+    "en": "Choose between value and reference, and say why."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Roles",
+   "nome_pt": "Papéis",
+   "ato": 2,
+   "comp": {
+    "pt": "Interfaces, herança, composição e polimorfismo",
+    "en": "Interfaces, inheritance, composition and polymorphism"
+   },
+   "missao": {
+    "pt": "Dar comportamentos novos sem criar uma árvore de classes sem fim.",
+    "en": "Add new behaviors without growing an endless class tree."
+   },
+   "sabe": {
+    "pt": "Acrescentar um comportamento mudando um só lugar.",
+    "en": "Add a behavior by changing a single place."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Motion",
+   "nome_pt": "Movimento",
+   "ato": 3,
+   "comp": {
+    "pt": "Game loop, tempo entre quadros (delta time), vetor, velocidade, aceleração e entrada",
+    "en": "Game loop, time between frames (delta time), vectors, speed, acceleration and input"
+   },
+   "missao": {
+    "pt": "Fazer o espetáculo correr igual em qualquer computador.",
+    "en": "Make the show run the same on any computer."
+   },
+   "sabe": {
+    "pt": "Medir a mesma distância em taxas de quadros diferentes.",
+    "en": "Measure the same distance at different frame rates."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Touch",
+   "nome_pt": "Toque",
+   "ato": 3,
+   "comp": {
+    "pt": "Colisão por retângulo e círculo, resposta, camadas e passo fixo",
+    "en": "Rectangle and circle collision, response, layers and fixed time step"
+   },
+   "missao": {
+    "pt": "Impedir que o quati atravesse a parede quando corre.",
+    "en": "Stop the coati from running through the wall."
+   },
+   "sabe": {
+    "pt": "Manter a colisão correta também em alta velocidade.",
+    "en": "Keep collisions correct at high speed too."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Cues",
+   "nome_pt": "Deixas",
+   "ato": 3,
+   "comp": {
+    "pt": "Eventos, delegates, lambdas, máquina de estados, animação e som opcional",
+    "en": "Events, delegates, lambdas, state machines, animation and optional sound"
+   },
+   "missao": {
+    "pt": "Ligar aplauso, pontuação e troca de cena sem misturar tudo.",
+    "en": "Connect applause, score and scene changes without tangling them."
+   },
+   "sabe": {
+    "pt": "Impedir estados impossíveis e remover o ouvinte no fim da cena.",
+    "en": "Prevent impossible states and remove the listener when the scene ends."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Trunk",
+   "nome_pt": "Baú",
+   "ato": 4,
+   "comp": {
+    "pt": "LINQ, dicionários, genéricos, arquivos, exceções, async e await",
+    "en": "LINQ, dictionaries, generics, files, exceptions, async and await"
+   },
+   "missao": {
+    "pt": "Salvar e recuperar a turnê, inclusive com arquivo danificado.",
+    "en": "Save and restore the tour, even from a damaged file."
+   },
+   "sabe": {
+    "pt": "Preservar os dados bons e carregar sem travar o palco.",
+    "en": "Keep the good data and load without freezing the stage."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Audience",
+   "nome_pt": "Plateia",
+   "ato": 4,
+   "comp": {
+    "pt": "Testes da regra, dificuldade, observação de jogadores, acessibilidade e desempenho",
+    "en": "Testing the rule, difficulty, watching players, accessibility and performance"
+   },
+   "missao": {
+    "pt": "Descobrir por que a plateia desiste na segunda fase.",
+    "en": "Find out why the audience gives up on the second level."
+   },
+   "sabe": {
+    "pt": "Apoiar a mudança no que observou e protegê-la com teste.",
+    "en": "Base the change on what you observed and protect it with a test."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Premiere",
+   "nome_pt": "Estreia",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: um jogo pequeno, completo e jogável",
+    "en": "Final project: a small, complete, playable game"
+   },
+   "missao": {
+    "pt": "Estrear o seu próprio espetáculo.",
+    "en": "Premiere your own show."
+   },
+   "sabe": {
+    "pt": "Entregar um jogo com início, regra, fim e recomeço, testado e explicado.",
+    "en": "Deliver a game with a start, a rule, an end and a restart, tested and explained."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "O computador novo desenha 60 quadros por segundo; o antigo, 30. A cada quadro, o código soma 5 pontos à posição x do mico: x += 5 quer dizer “some 5 ao x atual”.",
+     "en": "The new computer draws 60 frames per second; the old one, 30. On every frame, the code adds 5 points to the tamarin’s position x: x += 5 means “add 5 to the current x”."
+    },
+    "situacao_fim": {
+     "pt": "São 5 × 60 = 300 pontos por segundo no novo e 5 × 30 = 150 no antigo. Por isso o palco de 600 pontos leva 2 segundos num e 4 no outro.",
+     "en": "That is 5 × 60 = 300 points per second on the new one and 5 × 30 = 150 on the old one. That’s why the 600-point stage takes 2 seconds on one and 4 on the other."
+    },
+    "pergunta": {
+     "pt": "Quantos pontos o mico anda em 1 segundo no computador antigo?",
+     "en": "How many points does the tamarin move in 1 second on the old computer?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "5",
+       "en": "5"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Isso é o que ele anda em um quadro. Quantos quadros cabem em um segundo?",
+       "en": "That is how far he goes in one frame. How many frames fit in one second?"
+      }
+     },
+     {
+      "texto": {
+       "pt": "150",
+       "en": "150"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso: 5 pontos × 30 quadros.",
+       "en": "That’s it: 5 points × 30 frames."
+      }
+     },
+     {
+      "texto": {
+       "pt": "300",
+       "en": "300"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Esse é o computador novo, com 60 quadros. O antigo desenha 30.",
+       "en": "That is the new computer, with 60 frames. The old one draws 30."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "O mesmo código dá 300 pontos por segundo num computador e 150 no outro.",
+     "en": "The same code gives 300 points per second on one computer and 150 on the other."
+    },
+    "situacao_fim": {
+     "pt": "O computador antigo pode desenhar menos quadros sem que a história fique mais lenta. Basta o código saber quanto tempo passou.",
+     "en": "The old computer can draw fewer frames without slowing down the story. The code just needs to know how much time has passed."
+    },
+    "pergunta": {
+     "pt": "O que precisa mudar?",
+     "en": "What needs to change?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O computador: o antigo é lento mesmo",
+       "en": "The computer: the old one is just slow"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Ele desenha menos quadros, mas a duração da história depende do código.",
+       "en": "It draws fewer frames, but how long the story lasts depends on the code."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O palco: o de baixo é mais largo",
+       "en": "The stage: the lower one is wider"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Os dois têm 600 pontos. Olhe o que o código conta.",
+       "en": "Both are 600 points wide. Look at what the code is counting."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O código: ele conta quadros, e não tempo",
+       "en": "The code: it counts frames, not time"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Cada quadro vale 5 pontos, demore o que demorar.",
+       "en": "That’s it. Every frame is worth 5 points, no matter how long it takes."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "Agora o método recebe quanto tempo passou desde o último quadro, em segundos. Falta a linha que move o mico.",
+     "en": "Now the method is told how much time has passed since the last frame, in seconds. The line that moves the tamarin is missing."
+    },
+    "situacao_fim": {
+     "pt": "Nos dois computadores, o mico anda 300 pontos por segundo e atravessa o palco em 2 segundos.",
+     "en": "On both computers, the tamarin moves 300 points per second and crosses the stage in 2 seconds."
+    },
+    "pergunta": {
+     "pt": "Qual linha faz ele andar igual nos dois?",
+     "en": "Which line makes him move the same on both?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "x += 300 * segundos;",
+       "en": "x += 300 * seconds;"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso: 300 pontos por segundo, vezes o tempo que passou.",
+       "en": "That’s it: 300 points per second, times the time that has passed."
+      }
+     },
+     {
+      "texto": {
+       "pt": "x += 10;",
+       "en": "x += 10;"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Conserta o antigo (10 × 30 = 300), mas o novo passa a andar 600.",
+       "en": "It fixes the old one (10 × 30 = 300), but the new one now moves 600."
+      }
+     },
+     {
+      "texto": {
+       "pt": "x = 300 * segundos;",
+       "en": "x = 300 * seconds;"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Sem o +=, a posição é trocada a cada quadro, e o mico fica quase parado no começo do palco.",
+       "en": "Without the +=, the position is replaced on every frame, and the tamarin stays almost still at the start of the stage."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-preguica",
+  "aviso": {
+   "pt": "Bastidor da Dona Preguiça",
+   "en": "Dona Preguiça’s backstage"
+  },
+  "convite": {
+   "pt": "O mesmo mico, o mesmo código e duas velocidades. Descubra o motivo e conserte a cena.",
+   "en": "Same tamarin, same code, two speeds. Find out why and fix the scene."
+  },
+  "comeco": {
+   "pt": "O que acontece se mudar só um número?",
+   "en": "What happens if you change just one number?"
+  },
+  "certo": {
+   "pt": "Muito bem. Olhe o bastidor.",
+   "en": "Very good. Look backstage."
+  },
+  "acabou": {
+   "pt": "Pronto: o espetáculo é o mesmo nas duas vilas.",
+   "en": "Done: the show is the same in both villages."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Cena consertada",
+    "en": "Scene fixed"
+   },
+   "texto": {
+    "pt": "Você previu, achou a causa no código e trocou quadro por segundo. No jogo, você ainda impede o mico de atravessar a parede.",
+    "en": "You predicted, found the cause in the code and swapped frames for seconds. In the game, you also stop the tamarin from going through the wall."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 5, da primeira linha de código às structs e records, e uma oficina para montar cenas.",
+   "en": "The first slice brings worlds 1 to 5, from the first line of code to structs and records, and a workshop to build scenes."
+  },
+  "mundos": [
+   "Lantern",
+   "Script",
+   "Rehearsal",
+   "Cast",
+   "Paper"
+  ]
+ }
+}
