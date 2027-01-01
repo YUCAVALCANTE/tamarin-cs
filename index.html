@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de C# grátis em jogo: classes, LINQ, async/await e .NET · Tamarin.cs</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender C# do zero criando jogos 2D: variáveis, classes, structs, interfaces, LINQ, eventos, async/await e testes no .NET. Em desenho, em português e inglês.">
+<meta name="theme-color" content="#f6e6c4">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/tamarin-cs/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/tamarin-cs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de C# grátis em jogo: classes, LINQ, async/await e .NET · Tamarin.cs">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender C# do zero criando jogos 2D: variáveis, classes, structs, interfaces, LINQ, eventos, async/await e testes no .NET. Em desenho, em português e inglês.">
+<meta property="og:url" content="https://yucavalcante.com/tamarin-cs/">
+<meta property="og:image" content="https://yucavalcante.com/tamarin-cs/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almendra:wght@700&family=Alegreya+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de C# grátis em jogo: classes, LINQ, async/await e .NET · Tamarin.cs",
+ "description": "Ementa de um jogo grátis para aprender C# do zero criando jogos 2D: variáveis, classes, structs, interfaces, LINQ, eventos, async/await e testes no .NET. Em desenho, em português e inglês.",
+ "url": "https://yucavalcante.com/tamarin-cs/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Iniciante",
+ "teaches": [
+  "C#",
+  "CSharp",
+  ".NET",
+  "programação orientada a objetos",
+  "classes e structs",
+  "records",
+  "interfaces",
+  "polimorfismo",
+  "LINQ",
+  "delegates e eventos",
+  "expressões lambda",
+  "async e await",
+  "tratamento de exceções",
+  "máquina de estados",
+  "detecção de colisão",
+  "game loop",
+  "delta time",
+  "desenvolvimento de jogos 2D",
+  "testes automatizados"
+ ],
+ "image": "https://yucavalcante.com/tamarin-cs/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Lanterna",
+   "description": "Primeiro programa, variáveis, tipos, texto, chamada de método, compilar e executar"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Roteiro",
+   "description": "Operadores, condições, switch, divisão inteira, conversões e comparação"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Ensaio",
+   "description": "Laços, listas, vetores, métodos, parâmetros, retorno e escopo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Elenco",
+   "description": "Classes, objetos, construtores, propriedades, referências e tipos anuláveis"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Papel",
+   "description": "Struct e classe, records, enum, igualdade e cópia"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Papéis",
+   "description": "Interfaces, herança, composição e polimorfismo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: Movimento",
+   "description": "Game loop, tempo entre quadros (delta time), vetor, velocidade, aceleração e entrada"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Toque",
+   "description": "Colisão por retângulo e círculo, resposta, camadas e passo fixo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Deixas",
+   "description": "Eventos, delegates, lambdas, máquina de estados, animação e som opcional"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Baú",
+   "description": "LINQ, dicionários, genéricos, arquivos, exceções, async e await"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Plateia",
+   "description": "Testes da regra, dificuldade, observação de jogadores, acessibilidade e desempenho"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Estreia",
+   "description": "Projeto final: um jogo pequeno, completo e jogável"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de C# grátis em jogo: classes, LINQ, async/await e .NET · Tamarin.cs" data-titulo-en="Free C# course as a game: classes, LINQ, async/await and .NET · Tamarin.cs" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Tamarin<b>.cs</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#jogar"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:690/836;--cel-l:208.70%;--cel-x:-107.25%;--cel-y:-2.39%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t" data-pt="Teatro de sombras: a figura articulada do mico-leão-dourado Tamarin, sentada num galho, acena diante do pano iluminado; atrás, palmeiras e embaúbas; na frente, a plateia de sapos, tatus e aves" data-en="Shadow theatre: the jointed figure of Tamarin, a golden lion tamarin sitting on a branch, waves in front of the lit cloth; palms and cecropia trees behind; in the foreground, an audience of toads, armadillos and birds">Teatro de sombras: a figura articulada do mico-leão-dourado Tamarin, sentada num galho, acena diante do pano iluminado; atrás, palmeiras e embaúbas; na frente, a plateia de sapos, tatus e aves</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="C# e criação de jogos" data-en="C# and game making">C# e criação de jogos</span></p>
+        <h1 id="titulo" style="--letras:10">Tamarin<span>.cs</span></h1>
+        <p class="slogan" data-pt="Recorte. Mova. Apresente." data-en="Cast it. Move it. Play it.">Recorte. Mova. Apresente.</p>
+        <p class="lead" data-pt="Uma trupe de teatro de sombras viaja pela Mata Atlântica, e as figuras só se mexem quando alguém escreve o que elas fazem. Com o mico Tamarin, você aprende C# do zero: classes, LINQ, eventos e async/await." data-en="A shadow theater troupe travels through the Atlantic Forest, and its puppets only move when someone writes what they do. With Tamarin, you learn C# from scratch: classes, LINQ, events and async/await.">Uma trupe de teatro de sombras viaja pela Mata Atlântica, e as figuras só se mexem quando alguém escreve o que elas fazem. Com o mico Tamarin, você aprende C# do zero: classes, LINQ, eventos e async/await.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="#jogar"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>12</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Tamarin.cs é um jogo para aprender C# e .NET criando pequenos jogos 2D. Você escreve classes, structs, interfaces, LINQ, eventos e async/await, e vê cada linha mover uma figura no palco. O jogo é o meio; a linguagem é o que se aprende." data-en="Tamarin.cs is a game to learn C# and .NET by making small 2D games. You write classes, structs, interfaces, LINQ, events and async/await, and watch each line move a puppet on stage. The game is the means; the language is what you learn.">Tamarin.cs é um jogo para aprender C# e .NET criando pequenos jogos 2D. Você escreve classes, structs, interfaces, LINQ, eventos e async/await, e vê cada linha mover uma figura no palco. O jogo é o meio; a linguagem é o que se aprende.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Iniciantes que querem criar jogos, estudantes, quem já programa em Python ou JavaScript e quem vai usar C# em outras áreas. Não pede nenhum conhecimento anterior." data-en="Beginners who want to make games, students, people who already code in Python or JavaScript, and anyone who will use C# in other fields. No previous knowledge needed.">Iniciantes que querem criar jogos, estudantes, quem já programa em Python ou JavaScript e quem vai usar C# em outras áreas. Não pede nenhum conhecimento anterior.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Programação. Combina com Coral.py, outra porta de entrada para programar, e com Gecko.test, que se aprofunda em testes." data-en="Suggested track: Programming. It pairs with Coral.py, another way into programming, and with Gecko.test, which goes deeper into testing.">Trilha sugerida: Programação. Combina com Coral.py, outra porta de entrada para programar, e com Gecko.test, que se aprofunda em testes.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="A turnê, em doze vilas" data-en="The tour, in twelve villages">A turnê, em doze vilas</span></h2>
+      <p class="intro" data-pt="Cada vila pede um espetáculo diferente. O que você cria em uma apresentação vai para o baú e reaparece na próxima, até a estreia do seu próprio jogo." data-en="Each village asks for a different show. What you create for one performance goes into the trunk and comes back in the next, until your own game premieres.">Cada vila pede um espetáculo diferente. O que você cria em uma apresentação vai para o baú e reaparece na próxima, até a estreia do seu próprio jogo.</p>
+      <p class="intro dica" data-pt="São 12 mundos em 4 atos. Toque numa vila para ver a missão e o que você sai sabendo." data-en="12 worlds in 4 acts. Tap a village to see its mission and what you’ll be able to do.">São 12 mundos em 4 atos. Toque numa vila para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/1196;--ar-cel:390/1800">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 1196" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="1196" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1800" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 1196" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:18.88%;--y:5.18%;--cx:50.00%;--cy:2.89%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Recorte" data-en="Cutout">Recorte</span></li><li class="ato-rot" style="--x:81.12%;--y:29.43%;--cx:50.00%;--cy:27.89%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Elenco" data-en="Cast">Elenco</span></li><li class="ato-rot" style="--x:18.88%;--y:53.68%;--cx:50.00%;--cy:52.89%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Cena" data-en="Scene">Cena</span></li><li class="ato-rot" style="--x:81.12%;--y:77.93%;--cx:50.00%;--cy:77.89%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Estreia" data-en="Premiere">Estreia</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:18.88%;--y:15.89%;--i:0;--cx:27.18%;--cy:8.56%">
+            <p class="no-ato"><span data-pt="Ato 1 · Recorte" data-en="Act 1 · Cutout">Ato 1 · Recorte</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Lanterna" data-en="Lantern">Lanterna</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:50.00%;--y:15.89%;--i:1;--cx:72.82%;--cy:8.56%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Roteiro" data-en="Script">Roteiro</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:81.12%;--y:15.89%;--i:2;--cx:50.00%;--cy:18.00%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Ensaio" data-en="Rehearsal">Ensaio</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:81.12%;--y:40.13%;--i:3;--cx:27.18%;--cy:33.56%">
+            <p class="no-ato"><span data-pt="Ato 2 · Elenco" data-en="Act 2 · Cast">Ato 2 · Elenco</span></p>
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Elenco" data-en="Cast">Elenco</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:50.00%;--y:40.13%;--i:4;--cx:72.82%;--cy:33.56%">
+            
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Papel" data-en="Paper">Papel</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:18.88%;--y:40.13%;--i:5;--cx:50.00%;--cy:43.00%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Papéis" data-en="Roles">Papéis</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:18.88%;--y:64.38%;--i:6;--cx:27.18%;--cy:58.56%">
+            <p class="no-ato"><span data-pt="Ato 3 · Cena" data-en="Act 3 · Scene">Ato 3 · Cena</span></p>
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="Movimento" data-en="Motion">Movimento</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:50.00%;--y:64.38%;--i:7;--cx:72.82%;--cy:58.56%">
+            
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Toque" data-en="Touch">Toque</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:81.12%;--y:64.38%;--i:8;--cx:50.00%;--cy:68.00%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Deixas" data-en="Cues">Deixas</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:81.12%;--y:88.63%;--i:9;--cx:27.18%;--cy:83.56%">
+            <p class="no-ato"><span data-pt="Ato 4 · Estreia" data-en="Act 4 · Premiere">Ato 4 · Estreia</span></p>
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Baú" data-en="Trunk">Baú</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:50.00%;--y:88.63%;--i:10;--cx:72.82%;--cy:83.56%">
+            
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Plateia" data-en="Audience">Plateia</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:18.88%;--y:88.63%;--i:11;--cx:50.00%;--cy:93.00%">
+            
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Estreia" data-en="Premiere">Estreia</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 540 410" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="540" height="410" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 12</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Recorte" data-en="Act 1 · Cutout">Ato 1 · Recorte</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Lanterna" data-en="Lantern">Lanterna</span></h3>
+            <p class="m-comp" data-pt="Primeiro programa, variáveis, tipos, texto, chamada de método, compilar e executar" data-en="First program, variables, types, text, method calls, compiling and running">Primeiro programa, variáveis, tipos, texto, chamada de método, compilar e executar</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Fazer Tamarin entrar em cena e dizer seu nome." data-en="Get Tamarin on stage to say his name.">Fazer Tamarin entrar em cena e dizer seu nome.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Separar erro de compilação de erro em execução." data-en="Tell a compile error from a runtime error.">Separar erro de compilação de erro em execução.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Recorte" data-en="Act 1 · Cutout">Ato 1 · Recorte</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Roteiro" data-en="Script">Roteiro</span></h3>
+            <p class="m-comp" data-pt="Operadores, condições, switch, divisão inteira, conversões e comparação" data-en="Operators, conditions, switch, integer division, conversions and comparison">Operadores, condições, switch, divisão inteira, conversões e comparação</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Decidir como a figura reage a cada tecla." data-en="Decide how the puppet reacts to each key.">Decidir como a figura reage a cada tecla.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Cobrir todos os casos, até o de nenhuma tecla." data-en="Cover every case, even when no key is pressed.">Cobrir todos os casos, até o de nenhuma tecla.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Recorte" data-en="Act 1 · Cutout">Ato 1 · Recorte</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Ensaio" data-en="Rehearsal">Ensaio</span></h3>
+            <p class="m-comp" data-pt="Laços, listas, vetores, métodos, parâmetros, retorno e escopo" data-en="Loops, lists, arrays, methods, parameters, return values and scope">Laços, listas, vetores, métodos, parâmetros, retorno e escopo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Pôr uma fileira de vaga-lumes no palco sem repetir código." data-en="Put a row of fireflies on stage without repeating code.">Pôr uma fileira de vaga-lumes no palco sem repetir código.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Reusar o mesmo método com qualquer quantidade, inclusive zero." data-en="Reuse the same method with any amount, zero included.">Reusar o mesmo método com qualquer quantidade, inclusive zero.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 2 · Elenco" data-en="Act 2 · Cast">Ato 2 · Elenco</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Elenco" data-en="Cast">Elenco</span></h3>
+            <p class="m-comp" data-pt="Classes, objetos, construtores, propriedades, referências e tipos anuláveis" data-en="Classes, objects, constructors, properties, references and nullable types">Classes, objetos, construtores, propriedades, referências e tipos anuláveis</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Criar um elenco em que cada figura tem estado próprio." data-en="Create a cast where each puppet has its own state.">Criar um elenco em que cada figura tem estado próprio.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Distinguir classe, objeto e referência, e tratar o null." data-en="Tell class, object and reference apart, and handle null.">Distinguir classe, objeto e referência, e tratar o null.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Elenco" data-en="Act 2 · Cast">Ato 2 · Elenco</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Papel" data-en="Paper">Papel</span></h3>
+            <p class="m-comp" data-pt="Struct e classe, records, enum, igualdade e cópia" data-en="Struct and class, records, enum, equality and copying">Struct e classe, records, enum, igualdade e cópia</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que mover uma posição copiada não move a figura." data-en="Find out why moving a copied position doesn’t move the puppet.">Descobrir por que mover uma posição copiada não move a figura.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher entre valor e referência, e dizer por quê." data-en="Choose between value and reference, and say why.">Escolher entre valor e referência, e dizer por quê.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Elenco" data-en="Act 2 · Cast">Ato 2 · Elenco</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Papéis" data-en="Roles">Papéis</span></h3>
+            <p class="m-comp" data-pt="Interfaces, herança, composição e polimorfismo" data-en="Interfaces, inheritance, composition and polymorphism">Interfaces, herança, composição e polimorfismo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Dar comportamentos novos sem criar uma árvore de classes sem fim." data-en="Add new behaviors without growing an endless class tree.">Dar comportamentos novos sem criar uma árvore de classes sem fim.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Acrescentar um comportamento mudando um só lugar." data-en="Add a behavior by changing a single place.">Acrescentar um comportamento mudando um só lugar.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 3 · Cena" data-en="Act 3 · Scene">Ato 3 · Cena</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="Movimento" data-en="Motion">Movimento</span></h3>
+            <p class="m-comp" data-pt="Game loop, tempo entre quadros (delta time), vetor, velocidade, aceleração e entrada" data-en="Game loop, time between frames (delta time), vectors, speed, acceleration and input">Game loop, tempo entre quadros (delta time), vetor, velocidade, aceleração e entrada</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Fazer o espetáculo correr igual em qualquer computador." data-en="Make the show run the same on any computer.">Fazer o espetáculo correr igual em qualquer computador.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Medir a mesma distância em taxas de quadros diferentes." data-en="Measure the same distance at different frame rates.">Medir a mesma distância em taxas de quadros diferentes.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Cena" data-en="Act 3 · Scene">Ato 3 · Cena</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Toque" data-en="Touch">Toque</span></h3>
+            <p class="m-comp" data-pt="Colisão por retângulo e círculo, resposta, camadas e passo fixo" data-en="Rectangle and circle collision, response, layers and fixed time step">Colisão por retângulo e círculo, resposta, camadas e passo fixo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Impedir que o quati atravesse a parede quando corre." data-en="Stop the coati from running through the wall.">Impedir que o quati atravesse a parede quando corre.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Manter a colisão correta também em alta velocidade." data-en="Keep collisions correct at high speed too.">Manter a colisão correta também em alta velocidade.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Cena" data-en="Act 3 · Scene">Ato 3 · Cena</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Deixas" data-en="Cues">Deixas</span></h3>
+            <p class="m-comp" data-pt="Eventos, delegates, lambdas, máquina de estados, animação e som opcional" data-en="Events, delegates, lambdas, state machines, animation and optional sound">Eventos, delegates, lambdas, máquina de estados, animação e som opcional</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Ligar aplauso, pontuação e troca de cena sem misturar tudo." data-en="Connect applause, score and scene changes without tangling them.">Ligar aplauso, pontuação e troca de cena sem misturar tudo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Impedir estados impossíveis e remover o ouvinte no fim da cena." data-en="Prevent impossible states and remove the listener when the scene ends.">Impedir estados impossíveis e remover o ouvinte no fim da cena.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 4 · Estreia" data-en="Act 4 · Premiere">Ato 4 · Estreia</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Baú" data-en="Trunk">Baú</span></h3>
+            <p class="m-comp" data-pt="LINQ, dicionários, genéricos, arquivos, exceções, async e await" data-en="LINQ, dictionaries, generics, files, exceptions, async and await">LINQ, dicionários, genéricos, arquivos, exceções, async e await</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Salvar e recuperar a turnê, inclusive com arquivo danificado." data-en="Save and restore the tour, even from a damaged file.">Salvar e recuperar a turnê, inclusive com arquivo danificado.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Preservar os dados bons e carregar sem travar o palco." data-en="Keep the good data and load without freezing the stage.">Preservar os dados bons e carregar sem travar o palco.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 4 · Estreia" data-en="Act 4 · Premiere">Ato 4 · Estreia</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Plateia" data-en="Audience">Plateia</span></h3>
+            <p class="m-comp" data-pt="Testes da regra, dificuldade, observação de jogadores, acessibilidade e desempenho" data-en="Testing the rule, difficulty, watching players, accessibility and performance">Testes da regra, dificuldade, observação de jogadores, acessibilidade e desempenho</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que a plateia desiste na segunda fase." data-en="Find out why the audience gives up on the second level.">Descobrir por que a plateia desiste na segunda fase.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Apoiar a mudança no que observou e protegê-la com teste." data-en="Base the change on what you observed and protect it with a test.">Apoiar a mudança no que observou e protegê-la com teste.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Estreia" data-en="Act 4 · Premiere">Ato 4 · Estreia</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Estreia" data-en="Premiere">Estreia</span></h3>
+            <p class="m-comp" data-pt="Projeto final: um jogo pequeno, completo e jogável" data-en="Final project: a small, complete, playable game">Projeto final: um jogo pequeno, completo e jogável</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Estrear o seu próprio espetáculo." data-en="Premiere your own show.">Estrear o seu próprio espetáculo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Entregar um jogo com início, regra, fim e recomeço, testado e explicado." data-en="Deliver a game with a start, a rule, an end and a restart, tested and explained.">Entregar um jogo com início, regra, fim e recomeço, testado e explicado.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Ver" data-en="Watch">Ver</b><span data-pt="O pedido da vila e a cena que não funciona." data-en="The village’s request and the scene that doesn’t work.">O pedido da vila e a cena que não funciona.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="O que o código fará no próximo quadro." data-en="What the code will do on the next frame.">O que o código fará no próximo quadro.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Mudar" data-en="Change">Mudar</b><span data-pt="Uma parte pequena por vez." data-en="One small part at a time.">Uma parte pequena por vez.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Espiar" data-en="Peek">Espiar</b><span data-pt="O bastidor, com posição, velocidade e estado." data-en="Backstage, with position, speed and state.">O bastidor, com posição, velocidade e estado.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Apresentar" data-en="Perform">Apresentar</b><span data-pt="Depois de passar nos testes, em computador rápido e lento." data-en="After passing the tests, on fast and slow computers.">Depois de passar nos testes, em computador rápido e lento.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="O mico que corria mais no computador novo" data-en="The tamarin that ran faster on the new computer">O mico que corria mais no computador novo</h3>
+          <p class="pg-convite" data-pt="O mesmo mico, o mesmo código e duas velocidades. Descubra o motivo e conserte a cena." data-en="Same tamarin, same code, two speeds. Find out why and fix the scene.">O mesmo mico, o mesmo código e duas velocidades. Descubra o motivo e conserte a cena.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 540 410" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="540" height="410" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Muito bem. Olhe o bastidor." data-certo-en="Very good. Look backstage." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: o espetáculo é o mesmo nas duas vilas." data-acabou-en="Done: the show is the same in both villages."><p data-fala><span data-pt="O que acontece se mudar só um número?" data-en="What happens if you change just one number?">O que acontece se mudar só um número?</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bastidor da Dona Preguiça" data-en="Dona Preguiça’s backstage">Bastidor da Dona Preguiça</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="O código, igual nas duas vilas" data-en="The code, the same in both villages" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >O código, igual nas duas vilas</text><text x="18" y="66" data-pt="void Update()" data-en="void Update()" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">void Update()</text><text x="18" y="91" data-pt="{" data-en="{" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">{</text><text x="18" y="116" data-pt="    x += 5;" data-en="    x += 5;" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.6" fill="#2a1510" xml:space="preserve">    x += 5;</text><text x="18" y="141" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">}</text><image href="img/arte/palco-pano.webp" x="20" y="168" width="150" height="100"/><text x="95" y="198" data-pt="Computador novo" data-en="New computer" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#2a1510" >Computador novo</text><text x="95" y="230" data-pt="60" data-en="60" text-anchor="middle" font-family="inherit" font-weight="700" font-size="24" fill="#2c4a7c" >60</text><text x="95" y="252" data-pt="quadros por segundo" data-en="frames per second" text-anchor="middle" font-family="inherit" font-weight="500" font-size="13.6" fill="#2a1510" >quadros por segundo</text><image href="img/arte/palco-pano.webp" x="190" y="168" width="150" height="100"/><text x="265" y="198" data-pt="Computador antigo" data-en="Old computer" text-anchor="middle" font-family="inherit" font-weight="700" font-size="15" fill="#2a1510" >Computador antigo</text><text x="265" y="230" data-pt="30" data-en="30" text-anchor="middle" font-family="inherit" font-weight="700" font-size="24" fill="#a83a12" >30</text><text x="265" y="252" data-pt="quadros por segundo" data-en="frames per second" text-anchor="middle" font-family="inherit" font-weight="500" font-size="13.6" fill="#2a1510" >quadros por segundo</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="Depois de 1 segundo" data-en="After 1 second" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >Depois de 1 segundo</text><text x="20" y="72" data-pt="Computador novo" data-en="New computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador novo</text><image href="img/arte/palco-50.webp" x="20" y="81" width="320" height="76"/><text x="340" y="72" data-pt="300 pontos" data-en="300 points" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#2c4a7c" >300 pontos</text><path d="M180.0 144l7 11h-14Z" fill="#fff" stroke="#2c4a7c" stroke-width="2"/><text x="20" y="178" data-pt="Computador antigo" data-en="Old computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador antigo</text><image href="img/arte/palco-25.webp" x="20" y="187" width="320" height="76"/><text x="340" y="178" data-pt="150 pontos" data-en="150 points" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#a83a12" >150 pontos</text><path d="M100.0 250l7 11h-14Z" fill="#fff" stroke="#a83a12" stroke-width="2"/><text x="20" y="288" data-pt="O palco tem 600 pontos." data-en="The stage is 600 points wide." text-anchor="start" font-family="inherit" font-weight="500" font-size="15" fill="#2a1510" >O palco tem 600 pontos.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O computador novo desenha 60 quadros por segundo; o antigo, 30. A cada quadro, o código soma 5 pontos à posição x do mico: x += 5 quer dizer “some 5 ao x atual”." data-en="The new computer draws 60 frames per second; the old one, 30. On every frame, the code adds 5 points to the tamarin’s position x: x += 5 means “add 5 to the current x”.">O computador novo desenha 60 quadros por segundo; o antigo, 30. A cada quadro, o código soma 5 pontos à posição x do mico: x += 5 quer dizer “some 5 ao x atual”.</p><p class="pg-depois" data-pt="São 5 × 60 = 300 pontos por segundo no novo e 5 × 30 = 150 no antigo. Por isso o palco de 600 pontos leva 2 segundos num e 4 no outro." data-en="That is 5 × 60 = 300 points per second on the new one and 5 × 30 = 150 on the old one. That’s why the 600-point stage takes 2 seconds on one and 4 on the other.">São 5 × 60 = 300 pontos por segundo no novo e 5 × 30 = 150 no antigo. Por isso o palco de 600 pontos leva 2 segundos num e 4 no outro.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="Quantos pontos o mico anda em 1 segundo no computador antigo?" data-en="How many points does the tamarin move in 1 second on the old computer?">Quantos pontos o mico anda em 1 segundo no computador antigo?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Isso é o que ele anda em um quadro. Quantos quadros cabem em um segundo?" data-diz-en="That is how far he goes in one frame. How many frames fit in one second?"><span data-pt="5" data-en="5">5</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso é o que ele anda em um quadro. Quantos quadros cabem em um segundo?" data-en="That is how far he goes in one frame. How many frames fit in one second?">Isso é o que ele anda em um quadro. Quantos quadros cabem em um segundo?</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso: 5 pontos × 30 quadros." data-diz-en="That’s it: 5 points × 30 frames."><span data-pt="150" data-en="150">150</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso: 5 pontos × 30 quadros." data-en="That’s it: 5 points × 30 frames.">Isso: 5 pontos × 30 quadros.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Esse é o computador novo, com 60 quadros. O antigo desenha 30." data-diz-en="That is the new computer, with 60 frames. The old one draws 30."><span data-pt="300" data-en="300">300</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Esse é o computador novo, com 60 quadros. O antigo desenha 30." data-en="That is the new computer, with 60 frames. The old one draws 30.">Esse é o computador novo, com 60 quadros. O antigo desenha 30.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bastidor da Dona Preguiça" data-en="Dona Preguiça’s backstage">Bastidor da Dona Preguiça</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="A mesma cena, duas durações" data-en="The same scene, two durations" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >A mesma cena, duas durações</text><text x="20" y="84" data-pt="Computador novo" data-en="New computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador novo</text><rect x="20" y="96" width="160" height="32" rx="3" fill="#2c4a7c" /><text x="168" y="118" data-pt="2 segundos" data-en="2 seconds" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#fff" >2 segundos</text><text x="20" y="172" data-pt="Computador antigo" data-en="Old computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador antigo</text><rect x="20" y="184" width="320" height="32" rx="3" fill="#a83a12" /><text x="328" y="206" data-pt="4 segundos" data-en="4 seconds" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#fff" >4 segundos</text><text x="20" y="258" data-pt="O tempo da história não deveria mudar." data-en="The story’s timing should not change." text-anchor="start" font-family="inherit" font-weight="500" font-size="15" fill="#2a1510" >O tempo da história não deveria mudar.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="O que aconteceu em meio segundo" data-en="What happened in half a second" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >O que aconteceu em meio segundo</text><text x="20" y="78" data-pt="Computador novo" data-en="New computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador novo</text><rect x="20.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="30.666666666666664" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="41.33333333333333" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="52.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="62.666666666666664" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="73.33333333333334" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="84.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="94.66666666666667" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="105.33333333333333" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="116.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="126.66666666666667" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="137.33333333333331" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="148.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="158.66666666666666" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="169.33333333333334" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="180.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="190.66666666666666" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="201.33333333333334" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="212.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="222.66666666666666" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="233.33333333333334" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="244.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="254.66666666666666" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="265.33333333333337" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="276.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="286.6666666666667" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="297.3333333333333" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="308.0" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="318.6666666666667" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><rect x="329.3333333333333" y="90" width="7.666666666666666" height="34" rx="1" fill="#2c4a7c" /><text x="20" y="146" data-pt="30 quadros × 5 = 150 pontos" data-en="30 frames × 5 = 150 points" text-anchor="start" font-family="inherit" font-weight="500" font-size="15" fill="#2a1510" >30 quadros × 5 = 150 pontos</text><text x="20" y="180" data-pt="Computador antigo" data-en="Old computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador antigo</text><rect x="20.0" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="41.33333333333333" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="62.666666666666664" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="84.0" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="105.33333333333333" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="126.66666666666667" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="148.0" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="169.33333333333334" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="190.66666666666666" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="212.0" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="233.33333333333334" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="254.66666666666666" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="276.0" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="297.3333333333333" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><rect x="318.6666666666667" y="192" width="18.333333333333332" height="34" rx="1" fill="#a83a12" /><text x="20" y="248" data-pt="15 quadros × 5 = 75 pontos" data-en="15 frames × 5 = 75 points" text-anchor="start" font-family="inherit" font-weight="500" font-size="15" fill="#2a1510" >15 quadros × 5 = 75 pontos</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="O mesmo código dá 300 pontos por segundo num computador e 150 no outro." data-en="The same code gives 300 points per second on one computer and 150 on the other.">O mesmo código dá 300 pontos por segundo num computador e 150 no outro.</p><p class="pg-depois" data-pt="O computador antigo pode desenhar menos quadros sem que a história fique mais lenta. Basta o código saber quanto tempo passou." data-en="The old computer can draw fewer frames without slowing down the story. The code just needs to know how much time has passed.">O computador antigo pode desenhar menos quadros sem que a história fique mais lenta. Basta o código saber quanto tempo passou.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="O que precisa mudar?" data-en="What needs to change?">O que precisa mudar?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Ele desenha menos quadros, mas a duração da história depende do código." data-diz-en="It draws fewer frames, but how long the story lasts depends on the code."><span data-pt="O computador: o antigo é lento mesmo" data-en="The computer: the old one is just slow">O computador: o antigo é lento mesmo</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Ele desenha menos quadros, mas a duração da história depende do código." data-en="It draws fewer frames, but how long the story lasts depends on the code.">Ele desenha menos quadros, mas a duração da história depende do código.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Os dois têm 600 pontos. Olhe o que o código conta." data-diz-en="Both are 600 points wide. Look at what the code is counting."><span data-pt="O palco: o de baixo é mais largo" data-en="The stage: the lower one is wider">O palco: o de baixo é mais largo</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Os dois têm 600 pontos. Olhe o que o código conta." data-en="Both are 600 points wide. Look at what the code is counting.">Os dois têm 600 pontos. Olhe o que o código conta.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Cada quadro vale 5 pontos, demore o que demorar." data-diz-en="That’s it. Every frame is worth 5 points, no matter how long it takes."><span data-pt="O código: ele conta quadros, e não tempo" data-en="The code: it counts frames, not time">O código: ele conta quadros, e não tempo</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Cada quadro vale 5 pontos, demore o que demorar." data-en="That’s it. Every frame is worth 5 points, no matter how long it takes.">Isso. Cada quadro vale 5 pontos, demore o que demorar.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bastidor da Dona Preguiça" data-en="Dona Preguiça’s backstage">Bastidor da Dona Preguiça</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="Falta uma linha" data-en="One line is missing" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >Falta uma linha</text><text x="18" y="70" data-pt="void Update(float segundos)" data-en="void Update(float seconds)" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">void Update(float segundos)</text><text x="18" y="95" data-pt="{" data-en="{" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">{</text><text x="18" y="120" data-pt="    ???" data-en="    ???" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13.6" fill="#2a1510" xml:space="preserve">    ???</text><text x="18" y="145" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="13.6" fill="#2a1510" xml:space="preserve">}</text><text x="20" y="196" data-pt="segundos = tempo desde o último quadro" data-en="seconds = time since the last frame" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#2a1510" >segundos = tempo desde o último quadro</text><text x="20" y="228" data-pt="Novo: perto de 0,017 por quadro" data-en="New: about 0.017 per frame" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#2c4a7c" >Novo: perto de 0,017 por quadro</text><text x="20" y="254" data-pt="Antigo: perto de 0,033 por quadro" data-en="Old: about 0.033 per frame" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#a83a12" >Antigo: perto de 0,033 por quadro</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><rect width="360" height="300" fill="#fff6e0"/><text x="20" y="34" data-pt="Depois de 1 segundo" data-en="After 1 second" text-anchor="start" font-family="inherit" font-weight="700" font-size="18" fill="#2a1510" >Depois de 1 segundo</text><text x="20" y="72" data-pt="Computador novo" data-en="New computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador novo</text><image href="img/arte/palco-50.webp" x="20" y="81" width="320" height="76"/><text x="340" y="72" data-pt="300 pontos" data-en="300 points" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#2c4a7c" >300 pontos</text><path d="M180.0 144l7 11h-14Z" fill="#fff" stroke="#2c4a7c" stroke-width="2"/><text x="20" y="178" data-pt="Computador antigo" data-en="Old computer" text-anchor="start" font-family="inherit" font-weight="700" font-size="16" fill="#2a1510" >Computador antigo</text><image href="img/arte/palco-50.webp" x="20" y="187" width="320" height="76"/><text x="340" y="178" data-pt="300 pontos" data-en="300 points" text-anchor="end" font-family="inherit" font-weight="700" font-size="16" fill="#a83a12" >300 pontos</text><path d="M180.0 250l7 11h-14Z" fill="#fff" stroke="#a83a12" stroke-width="2"/><text x="20" y="288" data-pt="Mesma distância, mesmo tempo." data-en="Same distance, same time." text-anchor="start" font-family="inherit" font-weight="500" font-size="15" fill="#2a1510" >Mesma distância, mesmo tempo.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Agora o método recebe quanto tempo passou desde o último quadro, em segundos. Falta a linha que move o mico." data-en="Now the method is told how much time has passed since the last frame, in seconds. The line that moves the tamarin is missing.">Agora o método recebe quanto tempo passou desde o último quadro, em segundos. Falta a linha que move o mico.</p><p class="pg-depois" data-pt="Nos dois computadores, o mico anda 300 pontos por segundo e atravessa o palco em 2 segundos." data-en="On both computers, the tamarin moves 300 points per second and crosses the stage in 2 seconds.">Nos dois computadores, o mico anda 300 pontos por segundo e atravessa o palco em 2 segundos.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Qual linha faz ele andar igual nos dois?" data-en="Which line makes him move the same on both?">Qual linha faz ele andar igual nos dois?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso: 300 pontos por segundo, vezes o tempo que passou." data-diz-en="That’s it: 300 points per second, times the time that has passed."><span data-pt="x += 300 * segundos;" data-en="x += 300 * seconds;">x += 300 * segundos;</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso: 300 pontos por segundo, vezes o tempo que passou." data-en="That’s it: 300 points per second, times the time that has passed.">Isso: 300 pontos por segundo, vezes o tempo que passou.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Conserta o antigo (10 × 30 = 300), mas o novo passa a andar 600." data-diz-en="It fixes the old one (10 × 30 = 300), but the new one now moves 600."><span data-pt="x += 10;" data-en="x += 10;">x += 10;</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Conserta o antigo (10 × 30 = 300), mas o novo passa a andar 600." data-en="It fixes the old one (10 × 30 = 300), but the new one now moves 600.">Conserta o antigo (10 × 30 = 300), mas o novo passa a andar 600.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Sem o +=, a posição é trocada a cada quadro, e o mico fica quase parado no começo do palco." data-diz-en="Without the +=, the position is replaced on every frame, and the tamarin stays almost still at the start of the stage."><span data-pt="x = 300 * segundos;" data-en="x = 300 * seconds;">x = 300 * segundos;</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Sem o +=, a posição é trocada a cada quadro, e o mico fica quase parado no começo do palco." data-en="Without the +=, the position is replaced on every frame, and the tamarin stays almost still at the start of the stage.">Sem o +=, a posição é trocada a cada quadro, e o mico fica quase parado no começo do palco.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-preguica.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Cena consertada" data-en="Scene fixed">Cena consertada</h4>
+            <p data-pt="Você previu, achou a causa no código e trocou quadro por segundo. No jogo, você ainda impede o mico de atravessar a parede." data-en="You predicted, found the cause in the code and swapped frames for seconds. In the game, you also stop the tamarin from going through the wall.">Você previu, achou a causa no código e trocou quadro por segundo. No jogo, você ainda impede o mico de atravessar a parede.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="O palco tem 600 pontos de largura. Na vila de cima, com um computador novo, o mico atravessa em 2 segundos. Na vila de baixo, com um antigo, leva 4. O código é o mesmo." data-en="The stage is 600 points wide. In the upper village, with a new computer, the tamarin crosses it in 2 seconds. In the lower village, with an old one, it takes 4. The code is the same.">O palco tem 600 pontos de largura. Na vila de cima, com um computador novo, o mico atravessa em 2 segundos. Na vila de baixo, com um antigo, leva 4. O código é o mesmo.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você prevê quanto ele anda em um segundo, mede no bastidor, descarta a explicação fácil e troca passo por quadro por velocidade por segundo." data-en="You predict how far he goes in one second, measure it backstage, rule out the easy explanation and swap steps per frame for speed per second.">Você prevê quanto ele anda em um segundo, mede no bastidor, descarta a explicação fácil e troca passo por quadro por velocidade por segundo.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="A distância em um segundo é a mesma a 60, a 30 e numa taxa irregular de quadros, e você explica a diferença entre quadro e segundo." data-en="The distance in one second is the same at 60, at 30 and at an irregular frame rate, and you explain the difference between a frame and a second.">A distância em um segundo é a mesma a 60, a 30 e numa taxa irregular de quadros, e você explica a diferença entre quadro e segundo.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="E se, no computador lento, o mico agora andar tanto em um quadro que passe pela parede sem tocá-la? Multiplicar pelo tempo não resolve: é preciso dividir o movimento em passos menores ou conferir o caminho inteiro." data-en="What if, on the slow computer, the tamarin now moves so far in one frame that he goes through the wall without touching it? Multiplying by time won’t help: you need to split the movement into smaller steps or check the whole path.">E se, no computador lento, o mico agora andar tanto em um quadro que passe pela parede sem tocá-la? Multiplicar pelo tempo não resolve: é preciso dividir o movimento em passos menores ou conferir o caminho inteiro.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem viaja com a trupe" data-en="Who travels with the troupe">Quem viaja com a trupe</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#a83a12">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-tamarin.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Tamarin</h3><p class="p-papel" data-pt="Guia · mico⁠-⁠leão⁠-⁠dourado" data-en="Guide · golden lion tamarin">Guia · mico⁠-⁠leão⁠-⁠dourado</p><p class="p-desc" data-pt="Move as figuras e ensaia quantas vezes precisar. É curioso e quer saber o que acontece se mudar só um número." data-en="He moves the puppets and rehearses as many times as it takes. He is curious and wants to know what happens if you change just one number.">Move as figuras e ensaia quantas vezes precisar. É curioso e quer saber o que acontece se mudar só um número.</p>
+        </li><li class="revela" style="--c:#a83a12">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-preguica.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Dona Preguiça</h3><p class="p-papel" data-pt="Diretora · preguiça⁠-⁠de⁠-⁠coleira" data-en="Director · maned sloth">Diretora · preguiça⁠-⁠de⁠-⁠coleira</p><p class="p-desc" data-pt="Lê o texto inteiro antes de deixar alguém entrar em cena. Como o compilador, ela aponta a linha e a regra." data-en="She reads the whole script before letting anyone on stage. Like the compiler, she points to the line and the rule.">Lê o texto inteiro antes de deixar alguém entrar em cena. Como o compilador, ela aponta a linha e a regra.</p>
+        </li><li class="revela" style="--c:#a83a12">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-beto.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Beto</h3><p class="p-papel" data-pt="Efeitos · quati" data-en="Effects · coati">Efeitos · quati</p><p class="p-desc" data-pt="Inventa brilho, trovão e chuva de estrelas, e esquece a regra do jogo. Ajuda a ver o que é enfeite e o que faz falta." data-en="He invents sparkles, thunder and showers of stars, and forgets the rule of the game. He helps you tell decoration from what is really needed.">Inventa brilho, trovão e chuva de estrelas, e esquece a regra do jogo. Ajuda a ver o que é enfeite e o que faz falta.</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="A estreia" data-en="The premiere">A estreia</span></h2>
+        <p data-pt="Você cria um jogo 2D pequeno, de tema livre, com uma regra clara, começo, fim e recomeço. Ele tem classes com papéis distintos, máquina de estados, movimento igual em qualquer computador, pelo menos seis testes e uma opção de acessibilidade. Depois você observa alguém jogando, muda algo e registra o motivo. O código sai como um projeto C# comum." data-en="You create a small 2D game on any theme, with a clear rule, a beginning, an end and a restart. It has classes with distinct roles, a state machine, movement that is the same on any computer, at least six tests and one accessibility option. Then you watch someone play, change something and write down why. The code is exported as a regular C# project.">Você cria um jogo 2D pequeno, de tema livre, com uma regra clara, começo, fim e recomeço. Ele tem classes com papéis distintos, máquina de estados, movimento igual em qualquer computador, pelo menos seis testes e uma opção de acessibilidade. Depois você observa alguém jogando, muda algo e registra o motivo. O código sai como um projeto C# comum.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:35"><b data-pt="Código" data-en="Code">Código</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">35%</span><span class="r-ev" data-pt="Tipos, classes e organização em C#." data-en="Types, classes and organization in C#.">Tipos, classes e organização em C#.</span></li><li class="revela" style="--peso:30"><b data-pt="Jogo" data-en="Game">Jogo</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Regra clara, em qualquer velocidade de quadros." data-en="A clear rule, at any frame rate.">Regra clara, em qualquer velocidade de quadros.</span></li><li class="revela" style="--peso:20"><b data-pt="Testes" data-en="Tests">Testes</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">20%</span><span class="r-ev" data-pt="Da regra, com falhas tratadas." data-en="Of the rule, with failures handled.">Da regra, com falhas tratadas.</span></li><li class="revela" style="--peso:15"><b data-pt="Melhoria" data-en="Improvement">Melhoria</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Feita a partir do que você observou." data-en="Made from what you observed.">Feita a partir do que você observou.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre." data-en="Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate.">Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 5, da primeira linha de código às structs e records, e uma oficina para montar cenas." data-en="The first slice brings worlds 1 to 5, from the first line of code to structs and records, and a workshop to build scenes.">O primeiro recorte traz os mundos 1 a 5, da primeira linha de código às structs e records, e uma oficina para montar cenas.</p>
+        <ul class="chips"><li><span data-pt="Lanterna" data-en="Lantern">Lanterna</span></li><li><span data-pt="Roteiro" data-en="Script">Roteiro</span></li><li><span data-pt="Ensaio" data-en="Rehearsal">Ensaio</span></li><li><span data-pt="Elenco" data-en="Cast">Elenco</span></li><li><span data-pt="Papel" data-en="Paper">Papel</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="O palco mostra, o bastidor explica" data-en="The stage shows, backstage explains">O palco mostra, o bastidor explica</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="Dois lados da cena" data-en="Two sides of the scene">Dois lados da cena</b><span data-pt="No palco, só o que a plateia vê. No bastidor, o nome, a posição e o estado de cada objeto." data-en="On stage, only what the audience sees. Backstage, the name, position and state of every object.">No palco, só o que a plateia vê. No bastidor, o nome, a posição e o estado de cada objeto.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="Ninguém precisa de reflexo rápido" data-en="No quick reflexes needed">Ninguém precisa de reflexo rápido</b><span data-pt="Todo espetáculo roda em câmera lenta ou quadro a quadro. Quem confere é o programa." data-en="Every show can run in slow motion or frame by frame. The program does the checking.">Todo espetáculo roda em câmera lenta ou quadro a quadro. Quem confere é o programa.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="Erro com tradução" data-en="Errors, explained">Erro com tradução</b><span data-pt="A mensagem original do compilador aparece com a explicação ao lado." data-en="The compiler’s original message appears with the explanation beside it.">A mensagem original do compilador aparece com a explicação ao lado.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Figuras próprias" data-en="Our own puppets">Figuras próprias</b><span data-pt="O teatro de sombras tem tradições em vários países. O jogo as credita e cria figuras da fauna brasileira, sem copiar personagens." data-en="Shadow theater has traditions in many countries. The game credits them and creates puppets of Brazilian animals, without copying characters.">O teatro de sombras tem tradições em vários países. O jogo as credita e cria figuras da fauna brasileira, sem copiar personagens.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Coral.py já está no ar e é gratuito: aprenda a programar do zero, em Python. A lógica que você aprender lá serve aqui." data-en="Coral.py is already live and free: learn to code from scratch, in Python. The logic you learn there works here too.">O Coral.py já está no ar e é gratuito: aprenda a programar do zero, em Python. A lógica que você aprender lá serve aqui.</p></div>
+        <a class="btn primario" href="/coral-py/"><span data-pt="Jogar o Coral.py" data-en="Play Coral.py">Jogar o Coral.py</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V50 C60 50 60 30 120 30 S180 50 240 50 300 30 360 30 420 50 480 50 540 30 600 30 660 50 720 50 780 30 840 30 900 50 960 50 1020 30 1080 30 1140 50 1200 50 1260 30 1320 30 1380 50 1440 50 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 540 410" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="540" height="410" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Tamarin<b>.cs</b></span></a></p>
+    <p data-pt="Tamarin.cs é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Tamarin.cs is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Tamarin.cs é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="C# e .NET são da Microsoft; este é um projeto independente. O mico-leão-dourado só existe na Mata Atlântica do Rio de Janeiro e continua ameaçado." data-en="C# and .NET belong to Microsoft; this is an independent project. The golden lion tamarin lives only in the Atlantic Forest of Rio de Janeiro and is still endangered.">C# e .NET são da Microsoft; este é um projeto independente. O mico-leão-dourado só existe na Mata Atlântica do Rio de Janeiro e continua ameaçado.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>
